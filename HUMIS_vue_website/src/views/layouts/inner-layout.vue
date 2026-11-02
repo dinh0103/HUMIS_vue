@@ -62,7 +62,7 @@
         </nav>
 
         <main>
-          page contents would go here
+          <slot></slot>
         </main>
 
         <nav class="minor bottom">
@@ -82,5 +82,200 @@
 </template>
 
 <style scoped>
+  section.container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  /*min-height: 70vh;*/
+  justify-content: space-between;
+  max-width: 780px;
 
+  header {
+    border-bottom: 6px solid #8b9650;
+  }
+
+  header img {
+    display: block;
+    width: 100%;
+  }
+
+  section.middle {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    div.left-side {
+      display: none;
+    }
+
+    section.inner {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      /*height: 100%;*/
+
+      nav.drop-down-menu {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        background-color: var(--grey-light);
+        padding: 20px 10px;
+        order: -1;
+
+        label {
+          display: flex;
+
+          select {
+            width: 100%;
+          }
+        }
+      }
+
+      nav.minor {
+        display: flex;
+        justify-content: center;
+        font-size: 10px;
+        align-items: center;
+
+        /*border: 3px solid blue;*/
+
+        a {
+          color: var(--black);
+          border-right: 1px solid black;
+          padding-right: 5px;
+          margin-right: 5px;
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+
+          img {
+            vertical-align: middle;
+          }
+
+          &:last-of-type {
+            border-right: none;
+          }
+
+          &:last-of-type {
+            text-decoration: underline;
+          }
+        }
+
+        &.top {
+          text-transform: uppercase;
+          margin-top: 10px;
+          align-items: center;
+          order: -2;
+        }
+
+        &.bottom {
+          text-transform: lowercase;
+          margin-bottom: 5px;
+        }
+      }
+
+      main {
+        padding: 30px;
+
+        nav {
+          border-bottom: 3px solid #444;
+          padding-bottom: 2px;
+          margin-bottom: 10px;
+          color: var(--burgundy);
+
+          a {
+            font-size: 10px;
+            color: var(--burgundy);
+            text-decoration: none;
+          }
+
+          span {
+            color: var(--burgundy);
+            font-size: 12px;
+            vertical-align: middle;
+          }
+        }
+
+
+      }
+    }
+  }
+
+  footer {
+    color: white;
+    background-color: var(--engDeptGreen);
+    text-align: center;
+    padding: 10px;
+    font-size: 10px;
+  }
+
+
+  /* Tablet and up overrides */
+  @media screen and (width >= 600px) {
+    section.middle {
+      flex-direction: row;
+
+      div.left-side {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30%;
+        background-color: var(--grey-light);
+        border-right: 2px solid var(--green-light);
+        padding-bottom: 20px;
+
+        nav.left-nav {
+          margin: 20px 20px 0;
+          /*border: 10px solid blue;*/
+
+          a {
+            display: block;
+            text-transform: uppercase;
+            font-size: 10px;
+            color: var(--black);
+            border-bottom: 2px solid var(--engDeptGreen);
+            text-decoration: none;
+            padding: 10px 0 10px 10px;
+
+            &:hover {
+              background-color: var(--engDeptGreen);
+              color: #fff;
+            }
+
+            &.active {
+              font-weight: bold;
+              font-size: 12px;
+            }
+          }
+        }
+
+        div.login-links {
+          /*border: 5px solid red;*/
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+      }
+
+      section.inner {
+        width: 70%;
+
+        nav.drop-down-menu {
+          display: none;
+        }
+
+        nav.minor {
+          justify-content: flex-end;
+        }
+
+        main {
+          min-height: 500px;
+        }
+      }
+    }
+  }
+}
 </style>

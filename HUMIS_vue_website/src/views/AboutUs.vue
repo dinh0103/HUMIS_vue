@@ -1,9 +1,15 @@
 <script setup>
 
+import InnerLayout from "@/views/layouts/inner-layout.vue";
 </script>
 
 <template>
-<p>this is my about us page!</p>
+  <inner-layout>
+
+    <p>this is my about us page!</p>
+
+  </inner-layout>
+
 </template>
 
 <style scoped>
