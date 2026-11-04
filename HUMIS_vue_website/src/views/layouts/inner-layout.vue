@@ -1,5 +1,6 @@
 <script setup>
 
+import BottomNav from "@/components/BottomNav.vue";
 </script>
 
 <template>
@@ -16,14 +17,14 @@
     <section class="middle">
       <div class="left-side">
         <nav class="left-nav">
-          <a href="about-us.html" class="active">About us</a>
+          <a href="about" class="active">About us</a>
           <a href="#">Faculty &amp; staff</a>
           <a href="#">Undergraduate students</a>
           <a href="#">Graduate students</a>
           <a href="#">Courses &amp; syllabi</a>
           <a href="new-announcements.html">News &amp; announcements</a>
           <a href="friends-alumni.html">Friends &amp; alumni</a>
-          <a href="contact-us.html">Contact us</a>
+          <a href="contact-us">Contact us</a>
         </nav>
 
         <div class="login-links">
@@ -39,14 +40,14 @@
 
           <label for="major-navigation">
             <select name="major-navigation" id="major-navigation">
-              <option value="about-us.html">About us</option>
+              <option value="about">About us</option>
               <option value="#">Faculty &amp; staff</option>
               <option value="#">Undergraduate students</option>
               <option value="#">Graduate students</option>
               <option value="#">Courses &amp; syllabi</option>
               <option value="#">News &amp; announcements</option>
               <option value="#">Friends &amp; alumni</option>
-              <option value="#">Contact us</option>
+              <option value="contact-us">Contact us</option>
             </select>
           </label>
         </nav>
@@ -54,7 +55,7 @@
         <nav class="minor top">
           <a href="#">Campus directory</a>
           <a href="#">Department calendar</a>
-          <a href="contact-us.html">Contact us</a>
+          <a href="contact-us">Contact us</a>
 
           <a href="#">
             <img src="@/assets/files/u_small.gif" alt="U of U Logo"/>
@@ -65,11 +66,7 @@
           <slot></slot>
         </main>
 
-        <nav class="minor bottom">
-          <a href="#">Disclaimer</a>
-          <a href="#">Text only</a>
-          <a href="#">Webmaster</a>
-        </nav>
+        <bottom-nav></bottom-nav>
 
       </section>
     </section>

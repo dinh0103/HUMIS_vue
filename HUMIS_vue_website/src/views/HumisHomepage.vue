@@ -1,5 +1,6 @@
 <script setup>
 
+import BottomNav from "@/components/BottomNav.vue";
 </script>
 
 <template>
@@ -14,7 +15,7 @@
       <nav>
         <a href="#">Campus directory</a>
         <a href="#">Department calendar</a>
-        <a href="contact-us.html">Contact us</a>
+        <a href="contact-us">Contact us</a>
 
         <a href="#">
           <img src="@/assets/files/u_small.gif" alt="U of U Logo"/>
@@ -24,14 +25,14 @@
       <nav class="drop-down-menu">
         <label for="major-navigation">
           <select name="major-navigation" id="major-navigation">
-            <option value="about-us.html">About us</option>
+            <option value="about">About us</option>
             <option value="#">Faculty &amp; staff</option>
             <option value="#">Undergraduate students</option>
             <option value="#">Graduate students</option>
             <option value="#">Courses &amp; syllabi</option>
             <option value="new-announcements.html">News &amp; announcements</option>
             <option value="#">Friends &amp; alumni</option>
-            <option value="#">Contact us</option>
+            <option value="contact-us">Contact us</option>
           </select>
         </label>
       </nav>
@@ -39,14 +40,14 @@
       <div class="green-box">
         <aside class="left-side">
           <nav class="left-nav">
-            <a href="about-us.html">About us</a>
+            <a href="about">About us</a>
             <a href="#">Faculty &amp; staff</a>
             <a href="#">Undergraduate students</a>
             <a href="#">Graduate students</a>
             <a href="#">Courses &amp; syllabi</a>
             <a href="new-announcements.html">News &amp; announcements</a>
             <a href="friends-alumni.html">Friends &amp; alumni</a>
-            <a href="contact-us.html">Contact us</a>
+            <a href="contact-us">Contact us</a>
           </nav>
         </aside>
 
@@ -84,11 +85,8 @@
         <div style="clear: both;"></div>
       </div>
 
-      <nav class="bottom">
-        <a href="#">Disclaimer</a>
-        <a href="#">Text only</a>
-        <a href="#">Webmaster</a>
-      </nav>
+      <bottom-nav></bottom-nav>
+
     </section>
 
     <footer>
@@ -118,45 +116,6 @@
     background-image: url('@/assets/files/uofu_medallion_rt.gif');
     background-repeat: no-repeat;
     background-position: bottom right;
-
-    > nav {
-      text-align: center;
-      font-size: 10px;
-      text-transform: uppercase;
-
-      a {
-        color: var(--black);
-        border-right: 1px solid black;
-        padding-right: 5px;
-        margin-right: 5px;
-        text-decoration: none;
-
-        &:hover {
-          text-decoration: underline;
-        }
-
-        img {
-          vertical-align: middle;
-        }
-
-        &:last-of-type {
-          border-right: none;
-        }
-      }
-
-      &.drop-down-menu {
-        border: 1px solid black;
-        margin-top: 10px;
-
-        select {
-          width: 100%;
-        }
-      }
-
-      &.bottom {
-        text-transform: lowercase;
-      }
-    }
   }
 
   div.green-box {
@@ -169,10 +128,6 @@
     aside {
       &.left-side {
         display: none;
-
-        nav {
-          /* nav styles here */
-        }
       }
     }
 
