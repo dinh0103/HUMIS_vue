@@ -11,16 +11,25 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: HumisHomepage,
+      meta: {
+        prettyName: 'home page',
+      }
     },
     {
       path: '/about',
       name: 'about',
       component: AboutUs,
+      meta: {
+        prettyName: 'about page',
+      }
     },
     {
       path: '/contact-us',
       name: 'contact-us',
-      component: ContactUs
+      component: ContactUs,
+      meta : {
+        prettyName: 'contact-us',
+      }
     }
   ],
 })
