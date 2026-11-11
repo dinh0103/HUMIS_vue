@@ -3,6 +3,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import HumisHomepage from "@/views/HumisHomepage.vue";
 import AboutUs from '@/views/AboutUs.vue'
 import ContactUs from "@/views/ContactUs.vue";
+import FriendsAlumni from "@/views/FriendsAlumni.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -12,7 +13,8 @@ const router = createRouter({
       name: 'home',
       component: HumisHomepage,
       meta: {
-        prettyName: 'home page',
+        prettyName: 'Home Page',
+        hideMe: true,
       }
     },
     {
@@ -20,7 +22,7 @@ const router = createRouter({
       name: 'about',
       component: AboutUs,
       meta: {
-        prettyName: 'about page',
+        prettyName: 'About Page',
       }
     },
     {
@@ -28,9 +30,17 @@ const router = createRouter({
       name: 'contact-us',
       component: ContactUs,
       meta : {
-        prettyName: 'contact-us',
+        prettyName: 'Contact Us',
       }
-    }
+    },
+    {
+      path: '/friends-alumni',
+      name: 'friends-alumni',
+      component: FriendsAlumni,
+      meta : {
+        prettyName: 'Friends & Alumni',
+      }
+    },
   ],
 })
 
