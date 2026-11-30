@@ -9,25 +9,25 @@ import LeftNav from "@/components/LeftNav.vue";
   <div class="container">
 
     <header>
-      <img src="@/assets/files/historyHome.gif" alt="U of U History Department logo"/>
-      <img src="@/assets/files/histHomepic.jpg" alt="Shelf of books"/>
+      <img src="../assets/files/historyHome.gif" alt="U of U History Department logo"/>
+      <img src="../assets/files/histHomepic.jpg" alt="Shelf of books"/>
     </header>
 
     <section class="middle">
 
-      <top-nav></top-nav>
+      <top-nav/>
 
       <nav class="drop-down-menu">
         <label for="major-navigation">
           <select name="major-navigation" id="major-navigation">
-            <option value="about">About us</option>
+            <option value="#">About us</option>
             <option value="#">Faculty &amp; staff</option>
             <option value="#">Undergraduate students</option>
             <option value="#">Graduate students</option>
             <option value="#">Courses &amp; syllabi</option>
-            <option value="new-announcements.html">News &amp; announcements</option>
+            <option value="#">News &amp; announcements</option>
             <option value="#">Friends &amp; alumni</option>
-            <option value="contact-us">Contact us</option>
+            <option value="#">Contact us</option>
           </select>
         </label>
       </nav>
@@ -40,7 +40,7 @@ import LeftNav from "@/components/LeftNav.vue";
         </aside>
 
         <main>
-          <img src="@/assets/files/women_w_pottery.jpg" alt="Women w pottery"/>
+          <img src="../assets/files/women_w_pottery.jpg" alt="Women w pottery"/>
 
           <p>The history of women in Mexico is a profound narrative of resilience, transformation, and leadership
             that spans from the pre-Columbian era to the modern day. In Mesoamerican civilizations like the Maya
@@ -49,31 +49,26 @@ import LeftNav from "@/components/LeftNav.vue";
             disrupted these traditions, imposing patriarchal colonial laws and Catholic structures that
             restricted women's autonomy. Yet, figures like Sor Juana Inés de la Cruz emerged during this time,
             defying social limitations to become one of the greatest scholars and poets of the Spanish Golden
-            Age, laying early intellectual foundations for women’s rights.
-          </p>
-
+            Age, laying early intellectual foundations for women’s rights.</p>
           <p>The 19th and early 20th centuries marked a major turning point as Mexican women actively shaped the
             nation's political identity. During the Mexican War of Independence, figures like Josefa Ortiz de
             Domínguez risked their lives to pass critical intelligence to insurgents. Decades later, during the
             Mexican Revolution (1910–1920), thousands of women known as soldaderas took up arms, served as camp
             followers, smuggled weapons, and worked as nurses and journalists. Despite their immense
             contributions to the birth of modern Mexico, women had to fight for decades more to gain formal
-            political recognition, finally securing the right to vote in national elections in 1953.
-          </p>
-
+            political recognition, finally securing the right to vote in national elections in 1953.</p>
           <p>In recent decades, the feminist movement in Mexico has achieved historic milestones while tackling
             deep-seated systemic challenges. The 21st century has seen a dramatic shift toward political parity,
             culminating in the historic election of Claudia Sheinbaum in 2024 as Mexico's first female
             president. Today, Mexican women continue to lead powerful grassroots movements, driving national
             conversations around gender equality, labor rights, and an end to gender-based violence. Their
-            ongoing advocacy continues to reshape the legal, social, and cultural landscape of the country.
-          </p>
+            ongoing advocacy continues to reshape the legal, social, and cultural landscape of the country.</p>
         </main>
 
         <div style="clear: both;"></div>
       </div>
 
-      <bottom-nav></bottom-nav>
+      <bottom-nav/>
 
     </section>
 
@@ -85,7 +80,7 @@ import LeftNav from "@/components/LeftNav.vue";
 </template>
 
 <style scoped>
-  div.container { /* Container div */
+div.container { /* Container div */
   min-width: 390px;
   max-width: 780px;
   margin: 0 auto;
@@ -116,6 +111,10 @@ import LeftNav from "@/components/LeftNav.vue";
     aside {
       &.left-side {
         display: none;
+
+        nav {
+          /* nav styles here */
+        }
       }
     }
 
@@ -142,7 +141,6 @@ import LeftNav from "@/components/LeftNav.vue";
     /* A breakpoint */
     section.middle {
       > nav { /* nav child */
-        text-align: right; /* Override the mobile property */
 
         &.drop-down-menu {
           display: none;
@@ -157,23 +155,6 @@ import LeftNav from "@/components/LeftNav.vue";
             display: block;
             float: left;
             width: 33%;
-
-            nav {
-              a {
-                display: block;
-                text-transform: uppercase;
-                font-size: 10px;
-                color: var(--black);
-                border-bottom: 2px solid var(--engDeptGreen);
-                text-decoration: none;
-                padding: 10px 0 10px 10px;
-
-                &:hover {
-                  background-color: var(--engDeptGreen);
-                  color: #fff;
-                }
-              }
-            }
           }
         }
 

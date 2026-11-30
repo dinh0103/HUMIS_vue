@@ -9,11 +9,11 @@ import LeftNav from "@/components/LeftNav.vue";
   <section class="container">
 
     <header>
-      <router-link :to=" { name: 'home' }">
-        <img src="@/assets/files/historyHeader.gif" alt="HUMIS project"/>
+      <router-link :to="{ name: 'home' }">
+        <img src="../../assets/files/historyHeader.gif" alt="HUMIS project"/>
       </router-link>
 
-      <img src="@/assets/files/histBooks01.jpg" alt="Books on a table"/>
+      <img src="../../assets/files/histBooks01.jpg" alt="Books on a table"/>
     </header>
 
     <section class="middle">
@@ -22,8 +22,8 @@ import LeftNav from "@/components/LeftNav.vue";
         <left-nav/>
 
         <div class="login-links">
-          <img src="@/assets/files/login-cis.gif" alt="Log into CIS"/>
-          <img src="@/assets/files/login-humis.gif" alt="Log into HUMIS"/>
+          <img src="../../assets/files/login-cis.gif" alt="Log into CIS"/>
+          <img src="../../assets/files/login-humis.gif" alt="Log into HUMIS"/>
         </div>
       </div>
 
@@ -34,14 +34,14 @@ import LeftNav from "@/components/LeftNav.vue";
 
           <label for="major-navigation">
             <select name="major-navigation" id="major-navigation">
-              <option value="about">About us</option>
+              <option value="about-us.html">About us</option>
               <option value="#">Faculty &amp; staff</option>
               <option value="#">Undergraduate students</option>
               <option value="#">Graduate students</option>
               <option value="#">Courses &amp; syllabi</option>
               <option value="#">News &amp; announcements</option>
               <option value="#">Friends &amp; alumni</option>
-              <option value="contact-us">Contact us</option>
+              <option value="#">Contact us</option>
             </select>
           </label>
         </nav>
@@ -52,7 +52,7 @@ import LeftNav from "@/components/LeftNav.vue";
           <slot></slot>
         </main>
 
-        <bottom-nav></bottom-nav>
+        <bottom-nav/>
 
       </section>
     </section>
@@ -62,28 +62,26 @@ import LeftNav from "@/components/LeftNav.vue";
     </footer>
 
   </section>
+
 </template>
 
 <style scoped>
-  section.container {
+section.container {
   background-color: white;
   display: flex;
   flex-direction: column;
-  /*min-height: 70vh;*/
   justify-content: space-between;
   max-width: 780px;
 
   header {
-    border-bottom: 6px solid #8b9650;
-  }
-
-  header img {
-    display: block;
-    width: 100%;
+    img {
+      width: 100%;
+      display: block;
+    }
   }
 
   section.middle {
-    height: 100%;
+    /*height: 100%;*/
     display: flex;
     flex-direction: column;
 
@@ -116,27 +114,6 @@ import LeftNav from "@/components/LeftNav.vue";
 
       main {
         padding: 30px;
-
-        nav {
-          border-bottom: 3px solid #444;
-          padding-bottom: 2px;
-          margin-bottom: 10px;
-          color: var(--burgundy);
-
-          a {
-            font-size: 10px;
-            color: var(--burgundy);
-            text-decoration: none;
-          }
-
-          span {
-            color: var(--burgundy);
-            font-size: 12px;
-            vertical-align: middle;
-          }
-        }
-
-
       }
     }
   }
@@ -148,7 +125,6 @@ import LeftNav from "@/components/LeftNav.vue";
     padding: 10px;
     font-size: 10px;
   }
-
 
   /* Tablet and up overrides */
   @media screen and (width >= 600px) {
@@ -165,7 +141,6 @@ import LeftNav from "@/components/LeftNav.vue";
         padding-bottom: 20px;
 
         div.login-links {
-          /*border: 5px solid red;*/
           display: flex;
           flex-direction: column;
           align-items: center;
