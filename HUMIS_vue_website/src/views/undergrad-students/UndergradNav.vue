@@ -10,33 +10,29 @@ const isOnOverview = computed(() => route.name === 'undergrad-overview');
   <nav class="undergrad-nav">
     <h4 v-if="!isOnOverview">Undergraduate Students</h4>
 
-    <router-link :to="{ name: 'undergrad-advising' }">Advising</router-link>
-    <router-link :to="{ name: 'undergrad-requirements' }">Requirements</router-link>
+    <router-link :to="{ name: 'advising' }">Advising</router-link>
+    <router-link :to="{ name: 'requirements' }">Requirements</router-link>
   </nav>
 </template>
 
 <style scoped>
-section.undergrad-nav {
+nav.undergrad-nav {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.75rem;
+  gap: 4px;
 
-  div.links {
-    display: flex;
-    flex-direction: column;
-    font-size: 0.75rem;
-    gap: 4px;
+  a {
+    color: var(--black);
+    text-decoration: none;
 
-    a {
-      color: var(--black);
-      text-decoration: none;
-
-      &:hover {
-        text-decoration: underline;
-      }
-
-      &.router-link-active {
-        font-weight: bold;
-      }
+    &:hover {
+      text-decoration: underline;
     }
 
+    &.router-link-active {
+      font-weight: bold;
+    }
   }
 }
 </style>
