@@ -12,6 +12,9 @@ const isOnOverview = computed(() => route.name === 'undergrad-overview');
 
     <router-link :to="{ name: 'advising' }">Advising</router-link>
     <router-link :to="{ name: 'requirements' }">Requirements</router-link>
+    <router-link :to="{ name: 'scholarships' }">Scholarships</router-link>
+
+
   </nav>
 </template>
 
@@ -33,6 +36,10 @@ nav.undergrad-nav {
     &.router-link-active {
       font-weight: bold;
     }
+  }
+
+  p {
+    margin-top: -0.2rem;
   }
 }
 </style>

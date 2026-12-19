@@ -12,6 +12,7 @@ import UndergraduateStudentsLandingPage from "@/views/undergrad-students/Undergr
 import Advising from "@/views/undergrad-students/Advising.vue";
 import Requirements from "@/views/undergrad-students/Requirements.vue";
 import UndergradOverview from "@/views/undergrad-students/UndergradOverview.vue";
+import Scholarships from "@/views/undergrad-students/Scholarships.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -96,6 +97,11 @@ const router = createRouter({
           path: 'overview',
           name: 'undergrad-overview',
           component: UndergradOverview,
+        },
+        {
+          path: 'scholarships',
+          name: 'scholarships',
+          component: Scholarships,
         },
       ],
       meta: {
