@@ -38,6 +38,6 @@ nav {
 
     /* Tablet and up overrides */
     @media screen and (width >= 600px) {
-        text-align: right;
+        text-align: right; /* Override the mobile property */
     }
 }

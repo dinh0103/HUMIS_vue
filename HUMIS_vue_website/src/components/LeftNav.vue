@@ -4,11 +4,10 @@ import {useRouter} from 'vue-router'
 
 <template>
   <nav class="left-nav">
-
     <router-link v-for="(route, index) in useRouter().options.routes
     .filter(route => route.meta.hideMe !== true)"
                  :key="index"
-                 :to="{name: route.name}"
+                 :to="{ name: route.name }"
     >
       {{ route.meta.prettyName }}
     </router-link>
@@ -19,7 +18,6 @@ import {useRouter} from 'vue-router'
 <style scoped>
 nav.left-nav {
   margin: 20px 20px 0;
-  /*border: 10px solid blue;*/
 
   a {
     display: block;
@@ -35,7 +33,7 @@ nav.left-nav {
       color: #fff;
     }
 
-    &.active {
+    &.router-link-active {
       font-weight: bold;
       font-size: 12px;
     }
