@@ -8,6 +8,8 @@ import FacultyListing from "@/views/faculty-and-staff/FacultyListing.vue";
 import StaffListing from "@/views/faculty-and-staff/StaffListing.vue";
 import NewFaculty from "@/views/faculty-and-staff/NewFaculty.vue";
 import FacultyDetails from "@/views/faculty-and-staff/FacultyDetails.vue";
+import UndergraduateStudentsLandingPage from "@/views/undergrad-students/UndergraduateStudentsLandingPage.vue";
+import Advising from "@/views/undergrad-students/Advising.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -21,6 +23,7 @@ const router = createRouter({
         hideMe: true,
       }
     },
+
     {
       path: '/about',
       name: 'about',
@@ -29,6 +32,7 @@ const router = createRouter({
         prettyName: 'About Us',
       }
     },
+
     {
       path: '/contact-us',
       name: 'contact-us',
@@ -37,6 +41,7 @@ const router = createRouter({
         prettyName: 'Contact Us',
       }
     },
+
     {
       path: '/faculty-and-staff',
       name: 'faculty-and-staff',
@@ -67,8 +72,25 @@ const router = createRouter({
       meta: {
         prettyName: 'Faculty and Staff',
       }
+    },
+
+    {
+      path: '/undergraduate-students',
+      name: 'undergraduate-students',
+      component: UndergraduateStudentsLandingPage,
+      redirect: { name: 'advising'},
+      children: [
+        {
+          path: 'advising',
+          name: 'advising',
+          component: Advising,
+        },
+      ],
+      meta: {
+        prettyName: 'Undergraduate Students',
+      }
     }
-  ],
+  ]
 })
 
 export default router
