@@ -57,6 +57,6 @@ h5.dark {
 p {
   margin: 0;
   text-align: left;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
 }
 </style>

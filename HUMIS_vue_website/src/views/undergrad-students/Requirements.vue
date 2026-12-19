@@ -19,4 +19,10 @@ h5 {
   margin: 0 0 8px;
 }
 
+p {
+  margin: 0;
+  text-align: left;
+  font-size: 0.8rem;
+}
+
 </style>
