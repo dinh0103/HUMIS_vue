@@ -1,25 +1,18 @@
 <script setup>
-import {useRoute} from 'vue-router';
-import {computed} from "vue";
+import { computed } from "vue";
+import { useRoute } from "vue-router";
 
 const route = useRoute();
-
+const isOnOverview = computed(() => route.name === 'undergrad-overview');
 </script>
 
 <template>
+  <nav class="undergrad-nav">
+    <h4 v-if="!isOnOverview">Undergraduate Students</h4>
 
-  <section class="undergrad-nav">
-    <h4>Undergraduate Students</h4>
-
-    <div class="links">
-
-      <router-link :to="{ name: 'advising'}">Advising</router-link>
-
-      <router-link :to="{ name: 'advising'}">Requirements</router-link>
-
-    </div>
-
-  </section>
+    <router-link :to="{ name: 'undergrad-advising' }">Advising</router-link>
+    <router-link :to="{ name: 'undergrad-requirements' }">Requirements</router-link>
+  </nav>
 </template>
 
 <style scoped>

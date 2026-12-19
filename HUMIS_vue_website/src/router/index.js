@@ -10,6 +10,8 @@ import NewFaculty from "@/views/faculty-and-staff/NewFaculty.vue";
 import FacultyDetails from "@/views/faculty-and-staff/FacultyDetails.vue";
 import UndergraduateStudentsLandingPage from "@/views/undergrad-students/UndergraduateStudentsLandingPage.vue";
 import Advising from "@/views/undergrad-students/Advising.vue";
+import Requirements from "@/views/undergrad-students/Requirements.vue";
+import UndergradOverview from "@/views/undergrad-students/UndergradOverview.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -78,12 +80,22 @@ const router = createRouter({
       path: '/undergraduate-students',
       name: 'undergraduate-students',
       component: UndergraduateStudentsLandingPage,
-      redirect: { name: 'advising'},
+      redirect: { name: 'undergrad-overview' },
       children: [
         {
           path: 'advising',
           name: 'advising',
           component: Advising,
+        },
+        {
+          path: 'requirements',
+          name: 'requirements',
+          component: Requirements,
+        },
+        {
+          path: 'overview',
+          name: 'undergrad-overview',
+          component: UndergradOverview,
         },
       ],
       meta: {
