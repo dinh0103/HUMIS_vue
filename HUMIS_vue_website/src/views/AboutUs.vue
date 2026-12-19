@@ -1,5 +1,4 @@
 <script setup>
-import { VuePerslides, VueperSlide } from  'vueperslides'
 
 
 import InnerLayout from "@/views/layouts/inner-layout.vue";
